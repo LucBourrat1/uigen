@@ -1,0 +1,70 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e57]: Create a pricing card component with a title, price, list of features, and a CTA button
+            - img [ref=e60]
+          - generic [ref=e76]:
+            - img [ref=e79]
+            - generic [ref=e84]:
+              - generic [ref=e87]: Creating App.jsx
+              - separator [ref=e88]
+              - generic [ref=e89]:
+                - paragraph [ref=e90]: "Done. Created a pricing card with:"
+                - list [ref=e91]:
+                  - listitem [ref=e92]:
+                    - strong [ref=e93]: Title & subtitle
+                    - text: with clear hierarchy
+                  - listitem [ref=e94]:
+                    - strong [ref=e95]: Price display
+                    - text: ($49/month)
+                  - listitem [ref=e96]:
+                    - strong [ref=e97]: CTA button
+                    - text: with hover effect
+                  - listitem [ref=e98]:
+                    - strong [ref=e99]: Feature list
+                    - text: with checkmark icons
+                  - listitem [ref=e100]:
+                    - strong [ref=e101]: Design
+                    - text: ": Emerald gradient card on dark slate background, \"Popular\" badge, and intentional spacing"
+        - generic [ref=e20]:
+          - textbox "Describe the React component you want to create..." [ref=e21]
+          - button [disabled] [ref=e22]:
+            - img [ref=e23]
+    - separator [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - tablist [ref=e31]:
+          - tab "Preview" [selected] [ref=e32]
+          - tab "Code" [ref=e33]
+        - generic [ref=e34]:
+          - button "Sign In" [ref=e35]
+          - button "Sign Up" [ref=e36]
+      - iframe [ref=e102]:
+        - generic [ref=f5e5]:
+          - generic [ref=f5e6]: Popular
+          - heading "Professional" [level=2] [ref=f5e7]
+          - paragraph [ref=f5e8]: Everything you need to scale
+          - generic [ref=f5e9]: $49/month
+          - button "Get Started" [ref=f5e10] [cursor=pointer]
+          - generic [ref=f5e11]:
+            - heading "What's included" [level=3] [ref=f5e12]
+            - generic [ref=f5e13]:
+              - img [ref=f5e14]
+              - generic [ref=f5e16]: Up to 10,000 API calls/month
+            - generic [ref=f5e17]:
+              - img [ref=f5e18]
+              - generic [ref=f5e20]: Priority email support
+            - generic [ref=f5e21]:
+              - img [ref=f5e22]
+              - generic [ref=f5e24]: Advanced analytics dashboard
+            - generic [ref=f5e25]:
+              - img [ref=f5e26]
+              - generic [ref=f5e28]: Custom integrations
+            - generic [ref=f5e29]:
+              - img [ref=f5e30]
+              - generic [ref=f5e32]: 99.9% uptime SLA
+  - alert [ref=e47]
